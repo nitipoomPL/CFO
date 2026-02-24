@@ -8,8 +8,8 @@ __pycache__/
 # Database
 *.db
 
-# Environment (มี API keys!)
-.env
+# Environment
+# .env  ← ไม่ซ่อนเพราะเป็น demo project
 
 # Node
 frontend/node_modules/
