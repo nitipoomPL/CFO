@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Database
+*.db
+
+# Environment (มี API keys!)
+.env
+
+# Node
+frontend/node_modules/
+
+# Uploads
+uploads/
+
+# IDE
+.vscode/
+.idea/
+.gemini/
